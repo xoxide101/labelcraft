@@ -2,6 +2,7 @@
  "name": "LabelCraft",
  "icon": "🏷",
  "about": "Labels",
+ "details": "Design and print labels: shipping, address and product labels on sheet layouts or label printers, with text, pictures, barcodes and QR codes.",
  "group": "Make and design",
  "order": 10,
  "entry": "index.html",
